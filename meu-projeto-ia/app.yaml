@@ -1,0 +1,15 @@
+
+runtime: nodejs20
+instance_class: F1
+
+env_variables:
+  # Adicione sua chave do Gemini aqui ou configure no painel do GCP
+  API_KEY: "SUA_CHAVE_AQUI"
+
+handlers:
+  - url: /.*
+    static_files: index.html
+    upload: index.html
+  - url: /(.*)
+    static_files: \1
+    upload: (.*)

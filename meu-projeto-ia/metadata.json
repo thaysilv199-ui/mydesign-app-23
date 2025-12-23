@@ -1,0 +1,11 @@
+
+{
+  "name": "MyDesign Pro - IA de Elite",
+  "description": "Plataforma profissional de geração e edição de imagens com Inteligência Artificial. Controle total para o proprietário.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "author": "Thay Silva",
+  "version": "1.1.0"
+}
